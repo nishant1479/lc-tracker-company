@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Data source repo (large, not needed for the web app)
+data_repo/
+
+# Env / secrets
+.env
+.env.local
